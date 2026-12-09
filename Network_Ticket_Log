@@ -1,0 +1,7 @@
+# Network Ticket Log - Example - Altron / Media24 Style
+| Ticket | Issue | Fix | Time |
+| --- | --- | --- | --- |
+| T-101 | User cannot login - AD locked | Reset password in AD, unlock account | 10 min |
+| T-102 | Printer offline in office | Restart spooler, check cable / IP | 15 min |
+| T-103 | VoIP phone no dial tone | Check Avaya PABX, re-seat cable, test | 20 min |
+| T-104 | Network slow in dept | Check switch, ping gateway, escalate to NOC | 30 min |
