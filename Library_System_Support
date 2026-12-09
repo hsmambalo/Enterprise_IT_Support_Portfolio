@@ -1,0 +1,6 @@
+# Library System Support - Mafikeng
+- System: Integrated Library System (ILS)
+- Users: Staff + Public workstations
+- Daily: Check server up, check ILS login, check printers
+- Weekly: Install updates, backup database, clean workstations
+- Training: Show staff how to search catalogue, issue / return books, reset patron password
