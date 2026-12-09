@@ -50,3 +50,5 @@ Windows 10/11 | Active Directory | O365/M365 | Remedy / ITSM / SLA | TCP/IP LAN/
 ## Certifications
 Microsoft Data Science Skills Programme (2020): AZ-900, DP-100, DP-200, DP-201, AI-100
 A+ and N+ (2011) | Cisco IT Essentials (2012) | NC NQF 5 IT Server Support (2013) | CTI Facilitator ICT (2016) | NetCampus Train-the-Trainer (2017)
+
+Try my SQL live on dbfiddle: Paste Portfolio-SQL-Demo.sql into dbfiddle.uk - Choose SQL Server 2025
