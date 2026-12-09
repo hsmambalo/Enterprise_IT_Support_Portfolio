@@ -1,0 +1,7 @@
+# Batch Job Checklist - BankservAfrica Style
+- [ ] Check console - Any red alerts?
+- [ ] Run nightly batch job at scheduled time
+- [ ] Check job log - Completed / Failed?
+- [ ] If Failed: Log ticket, escalate per SLA, do NOT re-run without approval
+- [ ] Verify DBA backup completed
+- [ ] Handover note to next shift: What ran, what failed, what is pending
